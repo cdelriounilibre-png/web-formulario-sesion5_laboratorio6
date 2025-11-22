@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Formulario de Registro</h1>
+
+
+    <section>
+        <div class="image-container">
+            <img src="IMG.jpg" alt="Imagen de ejemplo">      
+        </div>        
+    </section>
+
+
+    
+    <p>Te damos la bienvenida a nuestro equipo.</p>
+    <p>Regístrate con nosotros completando el siguiente formulario.</p>
+   
+
+    <form action="#" method="POST">
+        <!-- Agrupación de campos -->
+        <fieldset>
+            <legend>Información Personal</legend>
+
+            <!-- Nombre -->
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required minlength="2" maxlength="50">
+            <br>
+
+            <!-- Apellidos -->
+            <label for="apellido">Apellido:</label>
+            <input type="text" id="apellido" name="apellido" required minlength="2" maxlength="50">
+            <br>
+
+            <!-- Identificación -->
+            <label for="id">Identificación:</label>
+            <input type="text" id="id" name="id" required pattern="\d{8}" title="Debe ser un número de 8 dígitos.">
+            <br>
+
+            <!-- Correo Electrónico -->
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" required>
+            <br>
+
+            <!-- Ubicación -->
+            <label for="ubicacion">Ubicación:</label>
+            <input type="text" id="ubicacion" name="ubicacion" required>
+            <br>
+
+            <!-- Fecha -->
+            <label for="fecha">Fecha de Nacimiento:</label>
+            <input type="date" id="fecha" name="fecha" required>
+            <br>
+
+            <!-- Comentarios -->
+            <label for="comentarios">Comentarios:</label>
+            <textarea id="comentarios" name="comentarios" rows="4" cols="50"></textarea>
+            <br>
+
+        </fieldset>
+
+        <!-- Botón de envío -->
+        <button type="submit">Enviar</button>
+    </form>
+
+</body>
+</html>

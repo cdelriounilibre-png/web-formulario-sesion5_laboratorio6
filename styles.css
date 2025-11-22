@@ -1,0 +1,81 @@
+/* styles.css */
+
+/* Estilos generales */
+body {
+    background-image: url("IMG2.jpg");
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #fbf6f6;
+}
+
+p {
+    text-align: center;
+    color: #f8f6f6;
+}
+
+.image-container img {
+    width: 500%;
+    max-width: 600px;
+    display: block;
+  margin: 0 auto;
+}
+
+/* Estilos del formulario */
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 50%;
+    margin: 0 auto;
+}
+
+/* Campos y etiquetas */
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+input[type="text"], input[type="email"], input[type="date"], textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Estilo para el botón */
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Estilo para campos requeridos */
+input:required {
+    border-color: #f00;
+}
+
+input:valid {
+    border-color: #4CAF50;
+}
